@@ -38,6 +38,7 @@ Di daftar rapat, tiga titik di bawah tanggal menunjukkan sampai mana setiap rapa
 - **Rekam rapat:** mikrofon, suara sistem, atau keduanya. Mic dan suara sistem bisa dibisukan sendiri-sendiri, dan gain mikrofon bisa diatur.
   - Dua rapat yang berjalan bersamaan bisa direkam terpisah, asalkan suaranya diputar ke perangkat berbeda (misalnya satu ke speaker, satu ke headset).
   - Rekaman yang sudah ada (WAV, MP3, M4A, FLAC, OGG) bisa diimpor.
+  - Sebelum mulai merekam, Renear menanyakan dulu rapat mana yang direkam. Bila terlanjur merekam di agenda yang salah, rekaman beserta transkrip, dokumentasi, dan MoM bisa dipindahkan ke meeting yang benar.
 - **Isi otomatis dari undangan:** impor file undangan kalender (.ics) dari email, Outlook, Zoom, atau Google Calendar; judul, waktu, platform, peserta, dan agenda langsung terisi.
   - Atau tempel teks undangan (mis. daftar agenda harian dari WhatsApp): AI memisahkan setiap rapat, dan beberapa meeting bisa dibuat sekaligus. Link rapat ikut tersimpan, jadi rapat bisa langsung dibuka dengan tombol **Gabung rapat**.
 - **Transkrip langsung:** progres transkripsi dan cuplikan transkrip terbaru tampil di samping perekam selama rapat berjalan.

@@ -48,13 +48,14 @@ Di daftar rapat, tiga titik di bawah tanggal menunjukkan sampai mana setiap rapa
 - **MoM dan laporan:** pilih tingkat detail **Lengkap** atau **Ringkas**. Saat menyunting, preview halaman Word ikut diperbarui di sampingnya.
 - **Backup dan pindah perangkat:** semua rapat, dokumen, dan pengaturan disimpan ke satu file, lalu bisa diimpor di komputer lain.
 - **Sinkronisasi antar perangkat** (opsional, dengan akun Google): rapat, transkrip, dan hasil MoM/laporan sama di semua komputer Anda.
+- **Renear Pro dan jam tambahan:** beli Renear Pro (pakai API key sendiri, sekali bayar, berlaku selamanya) atau jam transkripsi tambahan yang tidak hangus, dibayar dengan QRIS langsung dari aplikasi.
 - **Tampilan bersih** dengan mode terang dan gelap, plus **update otomatis** di latar belakang.
 
 ## Cara memasang
 
 1. Buka halaman [Releases](https://github.com/mwahyuk/renear-releases/releases/latest) dan unduh `Renear_<versi>_x64-setup.exe`.
 2. Jalankan installer. Bila muncul **"Windows protected your PC"**, klik **More info → Run anyway**. Installer belum memakai sertifikat code signing.
-3. Buka Renear dan mulai rekam. Transkripsi dan pembuatan MoM langsung bisa dipakai tanpa mengisi API key apa pun, dengan kuota pemakaian bulanan.
+3. Buka Renear dan mulai rekam. Transkripsi dan pembuatan MoM langsung bisa dipakai tanpa mengisi API key apa pun, dengan kuota pemakaian bulanan. Bila kuota transkripsi kurang, jam tambahan bisa dibeli.
 
 Installer memasang Renear untuk pengguna Windows yang sedang login, tanpa hak admin, dan mengunduh WebView2 bila belum ada.
 
@@ -102,7 +103,7 @@ Tombol **Dapatkan key** di Renear langsung membuka halaman pembuatannya. Dengan 
 3. Scan QRIS yang muncul dengan aplikasi bank atau e-wallet. Nominalnya sudah terisi; bayar tepat sejumlah itu, termasuk tiga angka terakhirnya (kode unik pesanan Anda).
 4. Klik **Saya sudah bayar**. Admin Renear mencocokkan pembayaran Anda, lalu Pro aktif atau jam bertambah. Dialog boleh ditutup sambil menunggu; statusnya tetap tampil di kartu itu.
 
-Jam tambahan dipakai setelah kuota transkripsi bulanan habis dan tidak hangus di bulan berikutnya. QRIS satu pesanan berlaku 24 jam.
+Jam tambahan dipakai setelah kuota transkripsi bulanan habis dan tidak hangus di bulan berikutnya. QRIS satu pesanan berlaku 24 jam. Kartu pembelian hanya tampil selama pembelian dibuka oleh admin Renear, mulai versi 0.17.0.
 
 ### Ekspor PDF
 

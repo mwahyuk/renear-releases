@@ -84,14 +84,25 @@ Setelah masuk dengan Google, sinkronisasi bisa diaktifkan di **Pengaturan → Ak
 
 </details>
 
-### Memakai API key sendiri (opsional)
+### Memakai API key sendiri (fitur Pro)
 
-Kalau ingin memakai akun AI sendiri, buka **Pengaturan → AI & API**, aktifkan **Pakai API key sendiri**, lalu tambahkan key:
+**Pakai API key sendiri** adalah fitur **Renear Pro**. Pro bisa dibeli dari **Pengaturan → AI & API**, kartu **Renear Pro dan jam tambahan**: sekali bayar, berlaku selamanya, dan ikut ke semua komputer yang masuk dengan akun Google yang sama. Pengguna yang sudah memakai Renear sebelum fitur Pro ada tetap mendapatkannya.
+
+Bila Pro aktif, buka **Pengaturan → AI & API**, aktifkan **Pakai API key sendiri**, lalu tambahkan key:
 
 - **Groq** (transkripsi): gratis di console.groq.com.
 - **Google Gemini** (MoM dan laporan): gratis di aistudio.google.com.
 
-Tombol **Dapatkan key** di Renear langsung membuka halaman pembuatannya. Dengan key sendiri, pemakaian mengikuti batas akun Anda.
+Tombol **Dapatkan key** di Renear langsung membuka halaman pembuatannya. Dengan key sendiri, pemakaian mengikuti batas akun Anda. Bila Pro berakhir, Renear kembali memakai layanan Renear dan key Anda tetap tersimpan di komputer.
+
+### Membeli Renear Pro dan jam transkripsi tambahan
+
+1. Buka **Pengaturan → AI & API**, lalu pilih **Beli Pro** atau **Beli jam** di kartu **Renear Pro dan jam tambahan**.
+2. Bila belum, masuk dengan Google. Pembelian dicatat atas email akun itu.
+3. Scan QRIS yang muncul dengan aplikasi bank atau e-wallet. Nominalnya sudah terisi; bayar tepat sejumlah itu, termasuk tiga angka terakhirnya (kode unik pesanan Anda).
+4. Klik **Saya sudah bayar**. Admin Renear mencocokkan pembayaran Anda, lalu Pro aktif atau jam bertambah. Dialog boleh ditutup sambil menunggu; statusnya tetap tampil di kartu itu.
+
+Jam tambahan dipakai setelah kuota transkripsi bulanan habis dan tidak hangus di bulan berikutnya. QRIS satu pesanan berlaku 24 jam.
 
 ### Ekspor PDF
 

@@ -35,7 +35,7 @@ Di daftar rapat, tiga titik di bawah tanggal menunjukkan sampai mana setiap rapa
 
 ## Fitur utama
 
-- **Rekam rapat:** mikrofon, suara sistem, atau keduanya. Mic dan suara sistem bisa dibisukan sendiri-sendiri, dan gain mikrofon bisa diatur.
+- **Rekam rapat:** mikrofon, suara sistem, atau keduanya. Mic dan suara sistem bisa dibisukan sendiri-sendiri, gain mikrofon bisa diatur, dan sumber suara bisa diganti di tengah rekaman tanpa membuat rekaman baru.
   - Dua rapat yang berjalan bersamaan bisa direkam terpisah, asalkan suaranya diputar ke perangkat berbeda (misalnya satu ke speaker, satu ke headset).
   - Rekaman yang sudah ada (WAV, MP3, M4A, FLAC, OGG) bisa diimpor.
   - Sebelum mulai merekam, Renear menanyakan dulu rapat mana yang direkam. Bila terlanjur merekam di agenda yang salah, rekaman beserta transkrip, dokumentasi, dan MoM bisa dipindahkan ke meeting yang benar.

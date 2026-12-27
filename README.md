@@ -130,6 +130,7 @@ Renear mengecek versi baru saat dibuka dan beberapa kali sehari. Versi baru diun
 ## Data dan privasi
 
 - Rekaman, transkrip, dokumen, dan pengaturan tersimpan di komputer Anda (`%APPDATA%\com.renear.app`). API key disimpan di Windows Credential Manager.
+- Audio rekaman yang sudah ditranskrip bisa dihapus untuk mengosongkan disk, dipilih satu per satu atau menurut umur, di **Pengaturan → Audio**. Transkrip dan dokumennya tetap ada.
 - Bila sinkronisasi diaktifkan, salinan rapat (tanpa audio dan file Word/PDF) disimpan di server Renear seperti dijelaskan di atas.
 - Untuk transkripsi dan pembuatan dokumen, audio dan teks rapat dikirim ke layanan AI pihak ketiga (Groq, Google Gemini, Agnes AI), baik lewat layanan Renear maupun langsung bila memakai key sendiri. Isi rapat tidak disimpan oleh layanan Renear.
 - Untuk rapat yang bersifat rahasia, sebaiknya tidak memakai fitur AI.
